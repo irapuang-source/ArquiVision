@@ -10,7 +10,15 @@ A Hostinger cria a pasta, normalmente `public_html/review` ou `domains/vitrinepl
 ## 2. Ativar o SSL grátis
 hPanel > **Segurança > SSL** > instalar para `review.vitrineplural.com.br` (Let's Encrypt, grátis). Espere ficar "Ativo" antes do passo 3, senão o `.htaccess` força HTTPS num certificado que ainda não existe.
 
-## 3. Enviar os arquivos
+## 3. Enviar os arquivos — opção recomendada: Git (sem upload manual)
+hPanel > **Avançado > Git** > Criar repositório:
+- Repositório: `https://github.com/irapuang-source/ArquiVision.git`
+- Branch: `site` (contém só os arquivos públicos da página)
+- Diretório: a pasta do subdomínio `review` (a mesma do passo 1)
+- Clicar em **Criar** e depois em **Implantar**. Opcional: ativar a implantação automática (webhook) para cada atualização que eu enviar ao branch `site` entrar sozinha no ar.
+- Se o diretório não estiver vazio (a Hostinger às vezes cria um `default.php`), apague esse arquivo antes.
+
+## 3b. Alternativa: upload manual
 hPanel > **Gerenciador de Arquivos** > entrar na pasta do subdomínio > **Upload** do `pagina-review.zip` > **Extrair** ali mesmo.
 Confira se `index.html` ficou direto na pasta, e não dentro de uma subpasta `pagina/`.
 Mostrar arquivos ocultos para conferir que o `.htaccess` está lá.
