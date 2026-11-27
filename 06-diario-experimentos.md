@@ -28,3 +28,4 @@
 - Hospedagem trocada para a Hostinger (plano existente, sem custo novo).
 - Criados o `.htaccess` (HTTPS, cabeçalhos, cache), o pacote `pagina-review.zip` e o guia `08-publicacao-hostinger.md`.
 - Nada publicado: o envio é feito por você.
+- DNS confirmado na Hostinger: subdomínio automático; só o TXT da Meta a adicionar.

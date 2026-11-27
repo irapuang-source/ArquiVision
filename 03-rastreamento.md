@@ -65,7 +65,7 @@ Rastreadores pagos (AnyTrack, RedTrack, Voluum) **descartados**.
 
 - **Página de campanha em subdomínio:** `review.vitrineplural.com.br`, para não mexer no que já existe no domínio principal.
 - **Hospedagem:** Hostinger (plano existente), subdomínio criado no hPanel e upload do `pagina-review.zip`. Passo a passo em `08-publicacao-hostinger.md`.
-- **DNS:** se o DNS estiver na Hostinger, o subdomínio aponta sozinho; senão, criar o registro A/CNAME no painel onde o DNS estiver.
+- **DNS:** na Hostinger (confirmado). O subdomínio aponta sozinho; só falta o TXT de verificação da Meta.
 - **Meta:** Business Settings > Brand Safety > Domains > adicionar `vitrineplural.com.br` > verificar por registro **TXT** no DNS. A verificação vale para o domínio raiz e todos os subdomínios.
 - **Google Ads:** o URL final e o caminho de exibição usam o mesmo domínio. Rodapé com privacidade, divulgação e contato (já criados em `pagina/`).
 - **Ponto de atenção:** domínio `.com.br` para público dos EUA é permitido nas duas plataformas, mas pode reduzir um pouco a confiança do clique. A página é toda em inglês, e a política de privacidade informa que a operação é no Brasil (transparência).

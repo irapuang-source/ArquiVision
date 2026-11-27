@@ -25,7 +25,7 @@ Meta Business Settings > **Brand Safety > Domains** > Adicionar `vitrineplural.c
 hPanel > **Domínios > DNS / Nameservers > Gerenciar registros DNS** > adicionar registro **TXT**, nome `@`, com o valor copiado.
 Voltar à Meta e clicar em Verificar. A propagação pode levar de minutos a algumas horas.
 
-> Se o DNS do domínio **não** estiver na Hostinger (ex.: nameservers do registro.br), os registros TXT e o apontamento do subdomínio são feitos no painel onde o DNS estiver.
+> **Confirmado em 27/11/2026: o DNS de vitrineplural.com.br está na Hostinger.** O subdomínio criado no passo 1 já aponta sozinho, sem precisar de registro A ou CNAME manual. O TXT da Meta é o único registro a adicionar. Não apague nem altere os registros existentes (A, MX, etc.) para não derrubar o site ou o e-mail atuais.
 
 ## Antes de ligar anúncios (checklist)
 - [ ] Conteúdo da oferta preenchido e revisado (rodada 2)
