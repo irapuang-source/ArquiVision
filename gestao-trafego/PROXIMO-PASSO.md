@@ -20,7 +20,8 @@
 - Pixel "Escolha Certa - Pixel" (1504727968216736) criado no portfólio; não usado na fase 1 (link direto, otimização por clique).
 - Rascunho: campanha "GI | BR | Trafego | Teste medicao R$250" (status desligado) → conjunto "BR | 18-55 | amplo | cliques no link" (Tráfego, cliques no link, **orçamento total R$ 250**, término 02/12 15:45, Brasil, Advantage+) → anúncio "M1_video_solto" com URL `go.hotmart.com/U108697119X?src=meta_gi&sck={{ad.name}}` e página Escolha Certa.
 - **Anúncios prontos (27/11 16:10):** M1_video_solto (foto estudo), M2_guitarra_parada (foto guitarra parada), M3_black (foto estudo, preço Black). Fotos do ChatGPT originais (`criativos/originais/gi_c1/c2`), cortes 1:1 / 9:16 / 1.91:1, textos do `kit.md`, descrição com "Link de afiliado", CTA Saiba mais, aprimoramentos de IA (música, animação, texto, sobreposições) desligados. Sem erros no editor.
-- **Falta (você):** conferir a prévia, conferir o preço da Black no dia, ligar a campanha e clicar em **Ver prévia e publicar**.
+- **27/11 16:25:** os 3 anúncios publicados (M1, M2 em análise; M3 em processamento). Instagram escolha.certa2027 definido como identidade (exigência da Meta). **Campanha ainda DESLIGADA: ligar é decisão/clique do usuário.**
+- Ao ligar: acompanhar gasto e vendas (`sck` na Hotmart); pausar anúncio com R$ 114 sem venda; encerrar com R$ 217 sem venda; desligar M3 se a Black acabar.
 - Versões com texto aplicado (`criativos/finais/gi_foto_m*`) ficaram no repositório; não foram para a Meta (a extensão só envia os arquivos originais do usuário).
 
 ## Feito sem você (rodada 2c, 27/11/2026)
