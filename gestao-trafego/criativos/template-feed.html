@@ -3,17 +3,18 @@
      Fonte do sistema (DejaVu); para Google Fonts gratuitas, baixe o .ttf e use @font-face local. -->
 <html><head><meta charset="utf-8">
 <style>
-  :root { --bg:#1f2a1c; --fg:#f4efe2; --accent:#d9a441; }
+  :root { --bg:#1f2a1c; --bg2:#34452e; --fg:#f4efe2; --accent:#d9a441; }
   html,body { margin:0; height:100%; }
-  body { background: radial-gradient(circle at 30% 20%, #34452e, var(--bg) 70%); color:var(--fg);
+  body { background: radial-gradient(circle at 30% 20%, var(--bg2), var(--bg) 70%); color:var(--fg);
          font-family: "DejaVu Sans", sans-serif; display:flex; flex-direction:column;
          justify-content:space-between; box-sizing:border-box; padding:7% 8%; }
   .tag { font-size:2.2vh; letter-spacing:.2em; text-transform:uppercase; color:var(--accent); }
   h1 { font-family:"DejaVu Serif", serif; font-size:7.2vh; line-height:1.08; margin:.4em 0; }
   p  { font-size:3.4vh; line-height:1.35; opacity:.9; max-width:90%; }
-  .cta { align-self:flex-start; background:var(--accent); color:#1b1b1b; font-weight:700;
+  .cta { display:inline-block; align-self:flex-start; background:var(--accent); color:#1b1b1b; font-weight:700;
          font-size:3.2vh; padding:.7em 1.3em; border-radius:.4em; }
   .disc { font-size:1.8vh; opacity:.7; margin-top:1.2em; }
+  @media (max-aspect-ratio: 9/15) { body { padding:14% 8% 38% 8%; } }
 </style></head>
 <body>
   <div class="tag" id="tag">Review</div>
@@ -23,10 +24,11 @@
   </div>
   <div>
     <div class="cta" id="cta">Read the review</div>
-    <div class="disc">Ad · Affiliate link</div>
+    <div class="disc" id="disc">Ad · Affiliate link</div>
   </div>
 <script>
   const q = new URLSearchParams(location.search);
-  for (const id of ['tag','headline','sub','cta']) if (q.get(id)) document.getElementById(id).textContent = q.get(id);
+  for (const id of ['tag','headline','sub','cta','disc']) if (q.get(id)) document.getElementById(id).textContent = q.get(id);
+  for (const v of ['bg','accent','bg2']) if (q.get(v)) document.documentElement.style.setProperty('--'+v, q.get(v));
 </script>
 </body></html>

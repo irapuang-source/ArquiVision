@@ -15,6 +15,12 @@
 - Leitura direta do blog oficial: Energetic Seed identificada e promovida a nº 1; NeuroMind Pro (FORA) e Mobile Profits adicionadas.
 - Kit criativo da Energetic Seed em rascunho e revisado, com prompts para o ChatGPT em `criativos/prompts/energetic-seed.md`.
 
+## Campanha da Guitarra Intensiva (rascunho, NÃO publicada)
+- Conta de anúncios: **Irapuan Junior (1773146580448919)**, saldo pré-pago R$ 501,22 (compartilhado com a campanha "Air Fryer Fácil", que está ativa). Conta mantida fora do portfólio (a Meta não deixa remover depois).
+- Pixel "Escolha Certa - Pixel" (1504727968216736) criado no portfólio; não usado na fase 1 (link direto, otimização por clique).
+- Rascunho: campanha "GI | BR | Trafego | Teste medicao R$250" (status desligado) → conjunto "BR | 18-55 | amplo | cliques no link" (Tráfego, cliques no link, **orçamento total R$ 250**, término 02/12 15:45, Brasil, Advantage+) → anúncio "M1_video_solto" com URL `go.hotmart.com/U108697119X?src=meta_gi&sck={{ad.name}}` e página Escolha Certa.
+- **Falta (você):** anexar as imagens `criativos/finais/gi_m*_4x5.png` / `_9x16.png` (a Meta só mostra os campos de texto depois da mídia), colar os textos do `kit.md`, duplicar para M2 e M3, ajustar a data de início e publicar com a campanha ligada.
+
 ## Feito sem você (rodada 2c, 27/11/2026)
 - Página publicada na Hostinger com SSL; domínio verificado na Meta.
 - Marketplace Hotmart lido com sua sessão: 6 produtos modelados (detalhes em `01-matriz-ofertas.md`).
