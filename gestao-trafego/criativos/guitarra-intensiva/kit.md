@@ -9,6 +9,11 @@
 > ⚠️ **Regras do produtor que valem para os anúncios:** sem "Guitarra Intensiva", "G.I", "Rodrigo Ferrarezi" e "Oficial" em títulos, descrições e URLs visíveis; sem se passar pelo professor ou pela equipe; sem prometer ganhos, facilidades irreais ou "milagres técnicos"; Meta com **pixel e estrutura próprios**. Por isso a copy fala de "curso de guitarra online", nunca do nome.
 > Número de alunos: o marketplace diz +14.500 e a página diz +15.000. A copy não usa número.
 
+## Link de afiliado (confirmado em 27/11/2026)
+- Hotlink da página de vendas: `https://go.hotmart.com/U108697119X`
+- No anúncio da Meta: `https://go.hotmart.com/U108697119X?src=meta_gi&sck={{ad.name}}` (o `sck` volta no relatório de vendas da Hotmart e identifica o anúncio).
+- Material de divulgação na Hotmart: nenhum publicado. O produtor indica um portal do afiliado (link nas regras do produto) com imagens HD e vídeos; usar só o que estiver lá, sem logotipo no texto do anúncio.
+
 ## Público e hipóteses
 - **Público:** Brasil, 18–55, amplo (Advantage+). O criativo segmenta: quem já tem ou quer uma guitarra, quem parou de estudar, quem aprende sozinho pelo YouTube.
 - **Evento:** clique no link (fase 1). Venda conferida por anúncio pelo `src`/`sck` do hotlink (`sck={{ad.name}}`) no relatório da Hotmart.
