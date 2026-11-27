@@ -42,3 +42,9 @@ Base: a FTC exige que a divulgação seja "difficult to miss" e fácil de entend
 - [ ] Nenhum depoimento sem autorização e verificação
 - [ ] Texto legível no celular; áreas seguras 9:16 (evitar ~14% do topo e ~20% da base)
 - [ ] Promessa do anúncio = conteúdo da página = página do produtor
+
+## Fluxo com ChatGPT Imagens (prompt v2 do projeto)
+1. Claude gera `criativos/prompts/<oferta>.md`, um prompt por conceito, sem texto na imagem.
+2. Você gera no ChatGPT, dentro da cota da sua conta, e salva em `criativos/originais/`.
+3. Claude finaliza com `.claude/skills/criativos-e-roteiros/scripts/finalizar_imagem.py` → `criativos/finais/` (1:1, 4:5, 9:16 + ficha de origem).
+4. Se a cota acabar: templates HTML, fotos próprias ou materiais autorizados do produtor.

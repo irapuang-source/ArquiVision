@@ -1,0 +1,28 @@
+oferta,mercado,moeda,canal,cenario,ticket,comissao_pct,comissao_fixa,epc,reembolso,taxas_pct,taxa_fixa_por_venda,custo_var,cpc,passagem,conv_hop,margem_desejada,fonte
+US The Herbal (comissao 50% EST),US,USD,Meta - pagina propria,conservador,184.9,0.5,,2.81,0.15,0.035,0,0,2.0,0.25,,0.3,OBS AOV/EPC blog D24 out/2026; comissao EST
+US The Herbal (comissao 50% EST),US,USD,Meta - pagina propria,base,184.9,0.5,,3.9339999999999997,0.1,0.025,0,0,1.3,0.35,,0.3,OBS AOV/EPC blog D24 out/2026; comissao EST
+US The Herbal (comissao 50% EST),US,USD,Meta - pagina propria,otimista,184.9,0.5,,5.058,0.06,0.015,0,0,0.85,0.5,,0.3,OBS AOV/EPC blog D24 out/2026; comissao EST
+US The Herbal (comissao 50% EST),US,USD,Meta - link direto (se produtor permitir),conservador,184.9,0.5,,2.81,0.15,0.035,0,0,2.0,1.0,,0.3,idem
+US The Herbal (comissao 50% EST),US,USD,Meta - link direto (se produtor permitir),base,184.9,0.5,,3.9339999999999997,0.1,0.025,0,0,1.3,1.0,,0.3,idem
+US The Herbal (comissao 50% EST),US,USD,Meta - link direto (se produtor permitir),otimista,184.9,0.5,,5.058,0.06,0.015,0,0,0.85,1.0,,0.3,idem
+US Tube Mastery,US,USD,Google Search - pagina propria,conservador,213.8,0.5,,,0.15,0.035,0,0,2.5,0.25,0.01,0.3,OBS 50%/AOV blog D24; conv EST
+US Tube Mastery,US,USD,Google Search - pagina propria,base,213.8,0.5,,,0.1,0.025,0,0,1.75,0.35,0.02,0.3,OBS 50%/AOV blog D24; conv EST
+US Tube Mastery,US,USD,Google Search - pagina propria,otimista,213.8,0.5,,,0.06,0.015,0,0,1.1,0.5,0.03,0.3,OBS 50%/AOV blog D24; conv EST
+US Tube Mastery,US,USD,Meta - link direto (se produtor permitir),conservador,213.8,0.5,,,0.15,0.035,0,0,2.0,1.0,0.01,0.3,idem
+US Tube Mastery,US,USD,Meta - link direto (se produtor permitir),base,213.8,0.5,,,0.1,0.025,0,0,1.3,1.0,0.02,0.3,idem
+US Tube Mastery,US,USD,Meta - link direto (se produtor permitir),otimista,213.8,0.5,,,0.06,0.015,0,0,0.85,1.0,0.03,0.3,idem
+BR Infoproduto Hotmart R$197 (a escolher),BR,BRL,Meta - link direto (se produtor permitir),conservador,197,0.5,,,0.15,0,0.4,0,5.0,1.0,0.01,0.3,"ticket/comissao/conv EST; CPC infoproduto Trafius 2026 (R$3,20-8,00)"
+BR Infoproduto Hotmart R$197 (a escolher),BR,BRL,Meta - link direto (se produtor permitir),base,197,0.5,,,0.1,0,0.4,0,3.2,1.0,0.02,0.3,"ticket/comissao/conv EST; CPC infoproduto Trafius 2026 (R$3,20-8,00)"
+BR Infoproduto Hotmart R$197 (a escolher),BR,BRL,Meta - link direto (se produtor permitir),otimista,197,0.5,,,0.06,0,0.4,0,1.8,1.0,0.03,0.3,"ticket/comissao/conv EST; CPC infoproduto Trafius 2026 (R$3,20-8,00)"
+BR Infoproduto Hotmart R$197 (a escolher),BR,BRL,Meta - pagina propria,conservador,197,0.5,,,0.15,0,0.4,0,5.0,0.25,0.01,0.3,idem
+BR Infoproduto Hotmart R$197 (a escolher),BR,BRL,Meta - pagina propria,base,197,0.5,,,0.1,0,0.4,0,3.2,0.35,0.02,0.3,idem
+BR Infoproduto Hotmart R$197 (a escolher),BR,BRL,Meta - pagina propria,otimista,197,0.5,,,0.06,0,0.4,0,1.8,0.5,0.03,0.3,idem
+BR Infoproduto Hotmart R$197 (a escolher),BR,BRL,Google Search - pagina propria,conservador,197,0.5,,,0.15,0,0.4,0,4.0,0.25,0.015,0.3,CPC Search EST; intencao maior -> conv maior EST
+BR Infoproduto Hotmart R$197 (a escolher),BR,BRL,Google Search - pagina propria,base,197,0.5,,,0.1,0,0.4,0,2.5,0.35,0.025,0.3,CPC Search EST; intencao maior -> conv maior EST
+BR Infoproduto Hotmart R$197 (a escolher),BR,BRL,Google Search - pagina propria,otimista,197,0.5,,,0.06,0,0.4,0,1.5,0.5,0.035,0.3,CPC Search EST; intencao maior -> conv maior EST
+BR Mercado Livre produto R$150 (comissao 8% EST),BR,BRL,Meta - pagina propria,conservador,150,0.08,,,0.08,0,0,0,1.5,0.25,0.03,0.3,"comissao EST; CPC e-commerce Trafius 2026 (R$0,50-1,50); Search PROIBIDO pelo ML"
+BR Mercado Livre produto R$150 (comissao 8% EST),BR,BRL,Meta - pagina propria,base,150,0.08,,,0.05,0,0,0,0.9,0.35,0.05,0.3,"comissao EST; CPC e-commerce Trafius 2026 (R$0,50-1,50); Search PROIBIDO pelo ML"
+BR Mercado Livre produto R$150 (comissao 8% EST),BR,BRL,Meta - pagina propria,otimista,150,0.08,,,0.03,0,0,0,0.5,0.5,0.07,0.3,"comissao EST; CPC e-commerce Trafius 2026 (R$0,50-1,50); Search PROIBIDO pelo ML"
+BR Amazon produto R$150 (comissao 8% EST),BR,BRL,Meta - pagina propria,conservador,150,0.08,,,0.08,0,0,0,1.5,0.25,0.03,0.3,comissao 7-15% (terceiro); cookie 24h
+BR Amazon produto R$150 (comissao 8% EST),BR,BRL,Meta - pagina propria,base,150,0.08,,,0.05,0,0,0,0.9,0.35,0.05,0.3,comissao 7-15% (terceiro); cookie 24h
+BR Amazon produto R$150 (comissao 8% EST),BR,BRL,Meta - pagina propria,otimista,150,0.08,,,0.03,0,0,0,0.5,0.5,0.07,0.3,comissao 7-15% (terceiro); cookie 24h

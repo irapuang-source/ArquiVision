@@ -35,3 +35,12 @@
 - https://review.vitrineplural.com.br no ar (Hostinger, deploy via Git do branch `site`). Conferido: HTTP 200 na página, CSS e JS; cabeçalhos de segurança do .htaccess ativos; .htaccess e listagem de pasta bloqueados (403); render no celular igual ao teste local; subIDs aplicados no link.
 - Ainda é o modelo com placeholders e noindex. Nenhum anúncio aponta para ela.
 - Ambiente de nuvem próprio "ArquiVision" criado, com o domínio liberado para conferências.
+
+## 27/11/2026 · Rodada 2 — novo prompt (Brasil + EUA, R$ 0 fora da mídia, skills)
+- Repositório reorganizado: `gestao-trafego/` + `.claude/skills/`.
+- Instalados google-analytics-data 0.23.3 e Pillow 13.0.0, com versões fixadas e testadas.
+- 7 skills com scripts; 20 testes com dados fictícios (marca proibida, sem comissão, duplicata, estorno, clique sem venda) passando de primeira.
+- Catálogo de 19 linhas de redes. Achados: o Mercado Livre proíbe search pago (página oficial); a Shopee trata como irregular a compra de palavras-chave com link; Amazon US só aceita search para site próprio, sem marca.
+- Modelo BR × EUA: o link direto na Meta torna The Herbal (CPC de equilíbrio US$ 3,45) e Tube Mastery (US$ 1,88) viáveis no cenário base, contra CPC de US$ 1,30. Infoproduto BR inviável no base (R$ 1,77 contra R$ 3,20). ML/Amazon inviáveis com mídia paga.
+- Recomendação condicional: EUA · The Herbal · Meta · link direto. Verba sugerida: US$ 175 em 7 dias.
+- Gasto: US$ 0.
