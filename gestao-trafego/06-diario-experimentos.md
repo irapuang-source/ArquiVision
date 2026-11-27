@@ -59,3 +59,10 @@
 - Achado: **The Herbal Remedy Companion** (produto 466293, homeprepper) é outro produto, não a "The Herbal" do blog. Dados observados: US$ 19,99, 75%, US$ 10,55 líquido por venda, US$ 0,59 por visitante do carrinho, conversão do carrinho 4,00%, cancelamento 3,16%, anúncios pagos permitidos (tem Facebook Ad Builder), link direto para a página de vendas permitido.
 - `margem.py` com esses dados: **INVIÁVEL** em todos os cenários. Mesmo no limite teórico (100% dos cliques chegam ao carrinho) o CPC de equilíbrio é US$ 0,56, abaixo do CPC previsto de US$ 0,85–2,00.
 - 21 testes ok. Gasto: US$ 0.
+
+## 27/11/2026 · Rodada 2c — marketplace Hotmart (logado)
+- Filtro: aprovação imediata, ≥ 4 estrelas, ≥ 20 avaliações, por temperatura (2.003 resultados). Lidos detalhes e regras de 8 produtos.
+- Regras observadas: Meta liberada nos 6 modelados (Guitarra exige pixel próprio); Google com marca proibido em quase todos; Viva Sempre com Dinheiro proíbe Google Search.
+- `margem.py` (comissão observada, conversão estimada por faixa de preço, CPC Meta R$ 5,00/3,20/1,80): **nenhuma BR viável no base**. Melhor: Guitarra Intensiva 2.0 (CPC de equilíbrio R$ 2,18 no base; VIÁVEL no otimista; conversão de equilíbrio 1,47%). Defesa Pessoal e Academia de Português: equilíbrio só no otimista. Manicure, Excel e Inglês: inviáveis.
+- Matriz atualizada; shortlist BR: Guitarra (69), Manicure (66), Defesa Pessoal (64). Nenhuma afiliação pedida.
+- Gasto: US$ 0.

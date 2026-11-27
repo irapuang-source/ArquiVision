@@ -7,7 +7,7 @@
 
 ## Bloqueado por você (em ordem de impacto)
 1. **Digistore24 — acesso às ofertas "Upon Request":** Energetic Seed, The Herbal (US$ 184,90) e Mobile Profits **não aparecem no marketplace** da sua conta (busca feita logado em 27/11). Peça acesso ao gerente de afiliados da D24 (suporte / affiliate manager), citando o post "Top Offers October 2026", e informe o ID de produto ou o link de afiliado quando chegar.
-2. **Hotmart** (ou Kiwify/Eduzz): prints do marketplace com 5–10 produtos de temperatura alta e as regras de afiliação de cada um.
+2. **Hotmart — feito (rodada 2c).** Marketplace lido logado; shortlist BR: Guitarra Intensiva 2.0, Manicure Faby Cardoso, Defesa Pessoal Caveira 2.0. Nenhuma fecha no base. **Decisão sua:** testar a Guitarra Intensiva com teto pequeno para medir a conversão real (precisa ≥ 1,5%), ou esperar a Energetic Seed.
 3. **Teto de mídia** do piloto (sugestão: US$ 175 em 7 dias).
 4. **Contas:** Meta — portfólio "Escolha Certa" criado e domínio verificado; falta **adicionar a página** (marcar o aceite de termos em Configurações > Contas > Páginas), a **conta de anúncios** e o **pixel**. Google Ads e conta Google para a planilha continuam pendentes.
 
@@ -17,6 +17,7 @@
 
 ## Feito sem você (rodada 2c, 27/11/2026)
 - Página publicada na Hostinger com SSL; domínio verificado na Meta.
+- Marketplace Hotmart lido com sua sessão: 6 produtos modelados (detalhes em `01-matriz-ofertas.md`).
 - Marketplace D24 lido com sua sessão: The Herbal Remedy Companion (466293) medido e descartado pela margem (CPC de equilíbrio máx. US$ 0,56). Detalhes no diário.
 
 ## Próximo trabalho do Claude (assim que os dados chegarem)
