@@ -29,3 +29,9 @@
 - Criados o `.htaccess` (HTTPS, cabeçalhos, cache), o pacote `pagina-review.zip` e o guia `08-publicacao-hostinger.md`.
 - Nada publicado: o envio é feito por você.
 - DNS confirmado na Hostinger: subdomínio automático; só o TXT da Meta a adicionar.
+
+## 27/11/2026 · Página publicada
+
+- https://review.vitrineplural.com.br no ar (Hostinger, deploy via Git do branch `site`). Conferido: HTTP 200 na página, CSS e JS; cabeçalhos de segurança do .htaccess ativos; .htaccess e listagem de pasta bloqueados (403); render no celular igual ao teste local; subIDs aplicados no link.
+- Ainda é o modelo com placeholders e noindex. Nenhum anúncio aponta para ela.
+- Ambiente de nuvem próprio "ArquiVision" criado, com o domínio liberado para conferências.
