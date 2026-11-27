@@ -51,3 +51,11 @@
 - Kit criativo da Energetic Seed (rascunho) + prompts do ChatGPT + 2 SRTs. Revisão técnica: M1–M3 aprovadas.
 - Nova regra na revisão: "attract money/love" e "atrair dinheiro/amor". 21 testes ok.
 - Gasto: US$ 0.
+
+## 27/11/2026 · Rodada 2c — marketplace Digistore24 (logado) e Meta
+- Meta: portfólio empresarial "Escolha Certa" criado; vitrineplural.com.br **verificado** por TXT (DNS Hostinger). Página do Facebook ainda não adicionada ao portfólio (falta o aceite de termos, que só o usuário pode dar).
+- Hostinger: review.vitrineplural.com.br publicado como site próprio (o domínio raiz não estava na hospedagem), SSL ativo, deploy Git do branch `site` (implantação automática não disponível no fluxo novo; reimplantar à mão).
+- Marketplace D24, logado: **Energetic Seed, The Herbal (US$ 184,90), Tube Mastery e Mobile Profits não aparecem na busca pública** (buscas por nome, "tarot", "astrology", "zodiac", "seed"). As ofertas "Upon Request" do blog apontam só para o cadastro genérico; o formulário "Digistore24 Select" lista outras ofertas (BrocElite, Mushroom Design, Ojai Energetics). Caminho provável: pedir acesso ao gerente de afiliados da D24.
+- Achado: **The Herbal Remedy Companion** (produto 466293, homeprepper) é outro produto, não a "The Herbal" do blog. Dados observados: US$ 19,99, 75%, US$ 10,55 líquido por venda, US$ 0,59 por visitante do carrinho, conversão do carrinho 4,00%, cancelamento 3,16%, anúncios pagos permitidos (tem Facebook Ad Builder), link direto para a página de vendas permitido.
+- `margem.py` com esses dados: **INVIÁVEL** em todos os cenários. Mesmo no limite teórico (100% dos cliques chegam ao carrinho) o CPC de equilíbrio é US$ 0,56, abaixo do CPC previsto de US$ 0,85–2,00.
+- 21 testes ok. Gasto: US$ 0.
