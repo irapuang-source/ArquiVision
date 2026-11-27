@@ -1,0 +1,7 @@
+origem: criativos/originais/gi_c2_estudo.png
+titulo: Curso de guitarra pela metade
+sub: R$ 297 à vista ou 12x de R$ 32,55
+cta: Comprar
+selo: Publicidade · link de afiliado
+foco: 0.5,0.3
+arquivos: criativos/finais/gi_foto_m3_1x1.png, criativos/finais/gi_foto_m3_4x5.png, criativos/finais/gi_foto_m3_9x16.png

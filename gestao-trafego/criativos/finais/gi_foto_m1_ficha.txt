@@ -1,0 +1,7 @@
+origem: criativos/originais/gi_c2_estudo.png
+titulo: +300 aulas em ordem
+sub: Acesso vitalício · 7 dias de garantia
+cta: Ver o curso
+selo: Publicidade · link de afiliado
+foco: 0.5,0.3
+arquivos: criativos/finais/gi_foto_m1_1x1.png, criativos/finais/gi_foto_m1_4x5.png, criativos/finais/gi_foto_m1_9x16.png

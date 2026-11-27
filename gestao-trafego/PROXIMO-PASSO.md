@@ -19,7 +19,9 @@
 - Conta de anúncios: **Irapuan Junior (1773146580448919)**, saldo pré-pago R$ 501,22 (compartilhado com a campanha "Air Fryer Fácil", que está ativa). Conta mantida fora do portfólio (a Meta não deixa remover depois).
 - Pixel "Escolha Certa - Pixel" (1504727968216736) criado no portfólio; não usado na fase 1 (link direto, otimização por clique).
 - Rascunho: campanha "GI | BR | Trafego | Teste medicao R$250" (status desligado) → conjunto "BR | 18-55 | amplo | cliques no link" (Tráfego, cliques no link, **orçamento total R$ 250**, término 02/12 15:45, Brasil, Advantage+) → anúncio "M1_video_solto" com URL `go.hotmart.com/U108697119X?src=meta_gi&sck={{ad.name}}` e página Escolha Certa.
-- **Falta (você):** anexar as imagens `criativos/finais/gi_m*_4x5.png` / `_9x16.png` (a Meta só mostra os campos de texto depois da mídia), colar os textos do `kit.md`, duplicar para M2 e M3, ajustar a data de início e publicar com a campanha ligada.
+- **Anúncios prontos (27/11 16:10):** M1_video_solto (foto estudo), M2_guitarra_parada (foto guitarra parada), M3_black (foto estudo, preço Black). Fotos do ChatGPT originais (`criativos/originais/gi_c1/c2`), cortes 1:1 / 9:16 / 1.91:1, textos do `kit.md`, descrição com "Link de afiliado", CTA Saiba mais, aprimoramentos de IA (música, animação, texto, sobreposições) desligados. Sem erros no editor.
+- **Falta (você):** conferir a prévia, conferir o preço da Black no dia, ligar a campanha e clicar em **Ver prévia e publicar**.
+- Versões com texto aplicado (`criativos/finais/gi_foto_m*`) ficaram no repositório; não foram para a Meta (a extensão só envia os arquivos originais do usuário).
 
 ## Feito sem você (rodada 2c, 27/11/2026)
 - Página publicada na Hostinger com SSL; domínio verificado na Meta.

@@ -1,0 +1,7 @@
+origem: criativos/originais/gi_c1_parada.png
+titulo: Aquela guitarra parada?
+sub: Recomece do zero ao avançado, no seu ritmo
+cta: Saiba mais
+selo: Publicidade · link de afiliado
+foco: 0.65,0.35
+arquivos: criativos/finais/gi_foto_m2_1x1.png, criativos/finais/gi_foto_m2_4x5.png, criativos/finais/gi_foto_m2_9x16.png
