@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:02,500
+Free pipeline test
+
+2
+00:00:02,500 --> 00:00:05,000
+Captions burned in
+
+3
+00:00:05,000 --> 00:00:07,500
+Ready for real scripts

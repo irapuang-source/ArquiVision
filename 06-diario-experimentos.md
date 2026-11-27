@@ -1,0 +1,30 @@
+# Diário de experimentos
+
+## 27/11/2026 · Rodada 1 — pesquisa e preparação
+
+- **Feito:** ambiente diagnosticado, SDKs instalados, 10 ofertas pontuadas, modelo financeiro em 3 cenários, especificação de rastreamento, rascunhos Meta/Google, esboço do piloto.
+- **Observado:** dados de AOV, comissão e EPC só vieram do blog da Digistore24, que é promocional. A Energetic Seed tem EPC incoerente com o AOV.
+- **Aprendizado:** com uma página de pré-venda (passagem de ~35%), uma oferta precisa de EPC real ≥ ~US$ 4–5 para pagar CPC de US$ 1,30–1,75. No cenário base, nenhuma oferta passa no modelo.
+- **Bloqueios:** marketplace logado, Google Trends, Meta Ad Library, Transparency Center e páginas de política inacessíveis no ambiente. O download direto das páginas foi negado pela checagem de segurança da sessão.
+- **Próximo:** receber o CSV do marketplace, rodar o modelo com EPC e conversão reais, escolher a oferta e escrever o kit criativo e a página.
+- **Verba gasta:** US$ 0.
+
+## 27/11/2026 · Decisão: somente ferramentas gratuitas
+
+- Rastreadores pagos e Runway foram descartados.
+- O rastreamento passou a usar Google Apps Script + Sheets (`scripts/rastreamento-apps-script.gs`, sintaxe validada).
+- Os criativos passaram a usar HTML → PNG via Playwright e vídeo via FFmpeg, com teste ponta a ponta aprovado depois de corrigir a margem da legenda, que saía da tela.
+- Ponto em aberto: domínio próprio (~US$ 10/ano) para verificação na Meta.
+
+## 27/11/2026 · Domínio vitrineplural.com.br
+
+- Plano: subdomínio `review.` no Cloudflare Pages (free) e verificação Meta por TXT no domínio raiz.
+- Criadas a estrutura da página (review, privacidade, divulgação, contato) e o `tracking.js`.
+- Correção de segurança: o Apps Script agora usa `CLICK_KEY` (pública) para cliques e `SECRET` (só no postback) para vendas.
+- Teste no Playwright aprovado: subIDs no link de saída, registro do clique com `fbc`, layout móvel sem rolagem lateral.
+
+## 27/11/2026 · Hospedagem na Hostinger
+
+- Hospedagem trocada para a Hostinger (plano existente, sem custo novo).
+- Criados o `.htaccess` (HTTPS, cabeçalhos, cache), o pacote `pagina-review.zip` e o guia `08-publicacao-hostinger.md`.
+- Nada publicado: o envio é feito por você.

@@ -1,0 +1,40 @@
+# Publicação na Hostinger — passo a passo (você executa; nada foi publicado)
+
+Pacote pronto: `pagina-review.zip`, com o conteúdo de `pagina/` e o `.htaccess`.
+Os nomes de menu do hPanel podem variar um pouco. Se algum não bater, me mande um print.
+
+## 1. Criar o subdomínio
+hPanel > **Sites** > vitrineplural.com.br > **Domínios > Subdomínios** > criar `review`.
+A Hostinger cria a pasta, normalmente `public_html/review` ou `domains/vitrineplural.com.br/public_html/review`. Anote qual foi.
+
+## 2. Ativar o SSL grátis
+hPanel > **Segurança > SSL** > instalar para `review.vitrineplural.com.br` (Let's Encrypt, grátis). Espere ficar "Ativo" antes do passo 3, senão o `.htaccess` força HTTPS num certificado que ainda não existe.
+
+## 3. Enviar os arquivos
+hPanel > **Gerenciador de Arquivos** > entrar na pasta do subdomínio > **Upload** do `pagina-review.zip` > **Extrair** ali mesmo.
+Confira se `index.html` ficou direto na pasta, e não dentro de uma subpasta `pagina/`.
+Mostrar arquivos ocultos para conferir que o `.htaccess` está lá.
+
+## 4. Testar
+- Abrir `https://review.vitrineplural.com.br`: deve carregar o modelo com `[PRODUCT]`.
+- Abrir `http://` (sem s): deve redirecionar para `https://`.
+- A página está com `noindex`, ou seja, fora do Google orgânico, até a revisão final. Isso é proposital.
+
+## 5. Verificar o domínio na Meta (TXT)
+Meta Business Settings > **Brand Safety > Domains** > Adicionar `vitrineplural.com.br` > método **DNS TXT** > copiar o valor.
+hPanel > **Domínios > DNS / Nameservers > Gerenciar registros DNS** > adicionar registro **TXT**, nome `@`, com o valor copiado.
+Voltar à Meta e clicar em Verificar. A propagação pode levar de minutos a algumas horas.
+
+> Se o DNS do domínio **não** estiver na Hostinger (ex.: nameservers do registro.br), os registros TXT e o apontamento do subdomínio são feitos no painel onde o DNS estiver.
+
+## Antes de ligar anúncios (checklist)
+- [ ] Conteúdo da oferta preenchido e revisado (rodada 2)
+- [ ] `tracking.js` com o ENDPOINT e a CLICK_KEY reais
+- [ ] Pixel e GA4/GTM colados no `<head>`
+- [ ] Contato real em `contact.html` e data nas páginas legais
+- [ ] Postback da Digistore24 testado (log em Integrações)
+- [ ] Remover `noindex` só se quiser tráfego orgânico (para anúncios não é necessário)
+- [ ] **Sua aprovação** do piloto (canal, oferta, criativos, diária, teto, duração, regra de pausa)
+
+## Alternativa possível (não necessária)
+O plano da Hostinger roda PHP e MySQL, então o receptor do postback poderia morar no próprio domínio, em vez do Google Apps Script. A versão com Apps Script já está pronta e é grátis. Só vale migrar se a planilha virar gargalo de volume.
