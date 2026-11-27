@@ -1,0 +1,9 @@
+{"oferta": {"nome": "Energetic Seed", "termos_marca": ["energetic seed"], "marca_permitida_em_search": false},
+ "pecas": [
+  {"id": "M1", "canal": "meta", "pais": "US", "titulo": "A tarot guide that's always on", "texto": "Most readings end when the call does. Sara stays: chat any time for a year, plus daily and monthly forecasts.", "url_final": "https://LINK_DE_AFILIADO"},
+  {"id": "M2", "canal": "meta", "pais": "US", "titulo": "Draw your free card", "texto": "Curious what today's card says? Pull one free, then decide if you want the full year with Sara.", "url_final": "https://LINK_DE_AFILIADO"},
+  {"id": "M3", "canal": "meta", "pais": "US", "titulo": "$29 once. One full year.", "texto": "No monthly fees. One $29 payment unlocks a year of chats, your birth chart, forecasts and bonus rituals.", "url_final": "https://LINK_DE_AFILIADO"},
+  {"id": "V1", "canal": "meta", "pais": "US", "texto": "Pull one card before you scroll past this. This site lets you draw a free card in seconds. If you like it, Sara stays available by chat for a whole year. One payment: $29."},
+  {"id": "V2", "canal": "meta", "pais": "US", "texto": "$29 once, not $29 a month. I wanted daily forecasts without another subscription. One payment for a year of chats and a birth chart. 30-day guarantee."},
+  {"id": "TESTE-NEGATIVO", "canal": "meta", "pais": "US", "texto": "Are you broke? This birth chart guarantees income and will attract money fast."}
+ ]}

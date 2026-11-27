@@ -44,3 +44,10 @@
 - Modelo BR × EUA: o link direto na Meta torna The Herbal (CPC de equilíbrio US$ 3,45) e Tube Mastery (US$ 1,88) viáveis no cenário base, contra CPC de US$ 1,30. Infoproduto BR inviável no base (R$ 1,77 contra R$ 3,20). ML/Amazon inviáveis com mídia paga.
 - Recomendação condicional: EUA · The Herbal · Meta · link direto. Verba sugerida: US$ 175 em 7 dias.
 - Gasto: US$ 0.
+
+## 27/11/2026 · Rodada 2b — "faz pra mim"
+- Rede liberada: o blog oficial (7/10/2026) foi lido direto. Energetic Seed identificada (app de tarô "Sara", US$ 29 único, garantia de 30 dias, EPC 8,42) e promovida a nº 1 nos EUA. NeuroMind Pro (suplemento cognitivo) FORA; Mobile Profits PENDENTE (EPC 1,00).
+- Marketplace e páginas de vendas exigem login: continua dependendo do usuário.
+- Kit criativo da Energetic Seed (rascunho) + prompts do ChatGPT + 2 SRTs. Revisão técnica: M1–M3 aprovadas.
+- Nova regra na revisão: "attract money/love" e "atrair dinheiro/amor". 21 testes ok.
+- Gasto: US$ 0.

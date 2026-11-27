@@ -125,6 +125,12 @@ class Revisao(unittest.TestCase):
         r = self.status({"id": "m", "canal": "meta", "pais": "BR", "texto": "Este chá cura a ansiedade."})
         self.assertEqual(r["status"], "REPROVADO")
 
+    def test_promessa_de_atrair_dinheiro(self):
+        r = self.status({"id": "m", "canal": "meta", "pais": "US", "texto": "This ritual will attract money fast."})
+        self.assertEqual(r["status"], "REPROVADO")
+        r = self.status({"id": "m", "canal": "meta", "pais": "BR", "texto": "Ritual para atrair dinheiro."})
+        self.assertEqual(r["status"], "REPROVADO")
+
     def test_atributo_pessoal_meta(self):
         r = self.status({"id": "m", "canal": "meta", "pais": "US", "texto": "Are you overweight? Read this."})
         self.assertEqual(r["status"], "REPROVADO")

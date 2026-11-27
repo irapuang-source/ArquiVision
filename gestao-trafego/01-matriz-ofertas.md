@@ -8,9 +8,9 @@ Critérios (100 pts): demanda 25 · margem 25 · rastreabilidade 20 · jornada 1
 
 | Mercado | # | Oferta | Rede | Pontos | Elegibilidade | Confiança | O que falta |
 |---|---|---|---|---|---|---|---|
-| EUA | 1 | The Herbal | Digistore24 | 67 | PENDENTE | baixa | aprovar comissão; regra do produtor para Meta e link direto; ler página de vendas |
-| EUA | 2 | Tube Mastery and Monetization | Digistore24 | 66 | PENDENTE | média-baixa | conversão/EPC no marketplace; regra de link direto |
-| EUA | 3 | Fatal Blackout | Digistore24 | 58 | PENDENTE | baixa | dado atual no marketplace |
+| EUA | 1 | **Energetic Seed** (app de tarô, US$ 29 único) | Digistore24 | 71 | PENDENTE | média-baixa | aprovar comissão; regra do produtor para Meta e link direto; ler página de vendas |
+| EUA | 2 | The Herbal | Digistore24 | 67 | PENDENTE | baixa | idem; blog indica e-mail/native, não Meta |
+| EUA | 3 | Tube Mastery and Monetization | Digistore24 | 66 | PENDENTE | média-baixa | conversão/EPC no marketplace; regra de link direto |
 | BR | 1 | Infoproduto Hotmart (Finanças/Negócios) | Hotmart | 67 | PENDENTE | baixa | escolher produto no marketplace (temperatura, comissão, regras de mídia) |
 | BR | 2 | Infoproduto Kiwify/Eduzz | Kiwify/Eduzz | 59 | PENDENTE | baixa | idem |
 
@@ -23,6 +23,7 @@ Critérios (100 pts): demanda 25 · margem 25 · rastreabilidade 20 · jornada 1
 
 | Oferta · canal | Clique máximo pagável | Clique previsto | Custo projetado por venda | Status |
 |---|---|---|---|---|
+| EUA · **Energetic Seed** · Meta, **link direto** | US$ 5,17 | US$ 1,30 | US$ 5,18 | **VIÁVEL** (também no conservador) |
 | EUA · The Herbal · Meta, **link direto** | US$ 3,45 | US$ 1,30 | US$ 30,55 | **VIÁVEL** |
 | EUA · Tube Mastery · Meta, **link direto** | US$ 1,88 | US$ 1,30 | US$ 65,00 | **VIÁVEL** |
 | EUA · The Herbal · Meta, página própria | US$ 1,21 | US$ 1,30 | US$ 87,29 | inviável (viável no otimista) |

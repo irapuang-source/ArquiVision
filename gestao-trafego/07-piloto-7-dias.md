@@ -1,4 +1,12 @@
-# Esboço do piloto de 7 dias (rodada 2) — AGUARDA DADOS E APROVAÇÃO
+# Esboço do piloto de 7 dias (rodada 2b) — AGUARDA DADOS E APROVAÇÃO
+
+> **Atualização 27/11/2026 (dados lidos direto do blog oficial, 7/10/2026):** a candidata nº 1 passa a ser a **Energetic Seed**. É um app de tarô e astrologia com pagamento único de US$ 29, garantia de 30 dias, AOV de US$ 47 e EPC de US$ 8,42.
+> - Com link direto na Meta, o clique máximo pagável é US$ 5,17 (base) e US$ 3,45 (conservador), contra US$ 1,30–2,00 previstos.
+> - Não tem alegação de saúde.
+> - A ferramenta grátis "draw a card" aquece o tráfego frio.
+> - The Herbal cai para nº 2: o próprio blog diz que ela vai melhor em e-mail e native.
+> - Kit criativo em rascunho: `criativos/energetic-seed/kit.md`.
+> - Mesmas regras de verba e de pausa abaixo, recalculadas: pausar o anúncio com US$ 30 sem venda (1,5× o CPA-alvo de ~US$ 14) e encerrar o teste com US$ 60 sem venda (verificar o EPC real antes).
 
 ## Combinação recomendada (condicional)
 | Item | Proposta |
