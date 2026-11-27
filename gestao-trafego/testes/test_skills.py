@@ -131,6 +131,15 @@ class Revisao(unittest.TestCase):
         r = self.status({"id": "m", "canal": "meta", "pais": "BR", "texto": "Ritual para atrair dinheiro."})
         self.assertEqual(r["status"], "REPROVADO")
 
+    def test_promessa_de_prazo_e_marca_em_meta(self):
+        r = self.status({"id": "m", "canal": "meta", "pais": "BR", "texto": "Toque como profissional em 7 dias."})
+        self.assertEqual(r["status"], "REPROVADO")
+        r = self.status({"id": "m", "canal": "meta", "pais": "BR", "texto": "Acesso vitalício e 7 dias de garantia."})
+        self.assertNotEqual(r["status"], "REPROVADO")
+        r = revisar.revisa({"oferta": {"termos_marca": ["acmeslim"], "marca_permitida_em_meta": False},
+                            "pecas": [{"id": "m", "canal": "meta", "pais": "BR", "texto": "Curso AcmeSlim completo."}]})[0]
+        self.assertEqual(r["status"], "REPROVADO")
+
     def test_atributo_pessoal_meta(self):
         r = self.status({"id": "m", "canal": "meta", "pais": "US", "texto": "Are you overweight? Read this."})
         self.assertEqual(r["status"], "REPROVADO")

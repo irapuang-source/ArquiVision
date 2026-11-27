@@ -1,0 +1,60 @@
+{
+ "oferta": {
+  "nome": "Guitarra Intensiva",
+  "termos_marca": [
+   "guitarra intensiva",
+   "g.i",
+   "rodrigo ferrarezi",
+   "ferrarezi",
+   "oficial"
+  ],
+  "marca_permitida_em_search": false,
+  "marca_permitida_em_meta": false
+ },
+ "pecas": [
+  {
+   "id": "M1",
+   "canal": "meta",
+   "pais": "BR",
+   "titulo": "Curso de guitarra do zero ao avançado",
+   "texto": "Mais de 300 aulas em ordem, do zero ao avançado, com apostila e suporte do professor. Chega de vídeos soltos.",
+   "url_final": "https://LINK_DE_AFILIADO"
+  },
+  {
+   "id": "M2",
+   "canal": "meta",
+   "pais": "BR",
+   "titulo": "Volte a tocar no seu ritmo",
+   "texto": "A guitarra está parada? Recomece com um método passo a passo, no seu ritmo, com mais de 52 horas de aula.",
+   "url_final": "https://LINK_DE_AFILIADO"
+  },
+  {
+   "id": "M3",
+   "canal": "meta",
+   "pais": "BR",
+   "titulo": "Curso de guitarra pela metade",
+   "texto": "Black Friday: curso de guitarra de R$ 597 por R$ 297 à vista ou 12x de R$ 32,55. Vitalício, 7 dias de garantia.",
+   "url_final": "https://LINK_DE_AFILIADO"
+  },
+  {
+   "id": "V1",
+   "canal": "meta",
+   "pais": "BR",
+   "texto": "Aquela guitarra parada no canto do quarto. Dá para recomeçar com um método passo a passo, do zero ao avançado. Mais de 300 aulas, com apostila e suporte do professor. Acesso para sempre e 7 dias de garantia."
+  },
+  {
+   "id": "V2",
+   "canal": "meta",
+   "pais": "BR",
+   "texto": "Você não precisa de mais um vídeo solto de guitarra. Precisa de uma ordem de estudo. Este curso organiza isso do zero ao avançado. Acesso vitalício."
+  },
+  {
+   "id": "TESTE-NEGATIVO",
+   "canal": "meta",
+   "pais": "BR",
+   "titulo": "Guitarra Intensiva Oficial",
+   "texto": "Toque como profissional em 7 dias, resultado garantido, com Rodrigo Ferrarezi.",
+   "url_final": "https://LINK_DE_AFILIADO"
+  }
+ ]
+}

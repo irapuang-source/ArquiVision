@@ -33,6 +33,7 @@ ALEGACOES = [  # (regex, motivo)
     (r"\bfda[- ]approved\b|\baprovado pela anvisa\b", "aprovação regulatória (exige prova)"),
     (r"\bdoctors? hate\b|\bm[ée]dicos odeiam\b", "chamariz enganoso"),
     (r"\b\d{3,}\s*(dollars|reais|usd|brl)?\s*(per|por|a)\s*(day|dia)\b", "promessa de ganho diário"),
+    (r"\b(toque|tocar|toca|aprenda|aprender|domine|dominar|fale|falar|play|learn|master|speak)\b[^.|!?]{0,40}\b(em|in)\s+(apenas\s+|só\s+|just\s+|only\s+)?\d+\s*(dias?|days?|semanas?|weeks?|horas?|hours?)\b", "promessa de resultado em prazo curto"),
     (r"\battract(s|ing)?\s+(more\s+)?(money|wealth|abundance|love)\b|\batra(ir|ia|i)\s+(mais\s+)?(dinheiro|riqueza|prosperidade|amor)", "promessa de atrair dinheiro/amor (nicho espiritual)"),
 ]
 ATRIBUTOS = [  # Meta: não afirmar/insinuar atributos pessoais

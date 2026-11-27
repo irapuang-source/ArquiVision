@@ -66,3 +66,6 @@
 - `margem.py` (comissão observada, conversão estimada por faixa de preço, CPC Meta R$ 5,00/3,20/1,80): **nenhuma BR viável no base**. Melhor: Guitarra Intensiva 2.0 (CPC de equilíbrio R$ 2,18 no base; VIÁVEL no otimista; conversão de equilíbrio 1,47%). Defesa Pessoal e Academia de Português: equilíbrio só no otimista. Manicure, Excel e Inglês: inviáveis.
 - Matriz atualizada; shortlist BR: Guitarra (69), Manicure (66), Defesa Pessoal (64). Nenhuma afiliação pedida.
 - Gasto: US$ 0.
+- Guitarra Intensiva: página de vendas lida — **preço real hoje R$ 297** (Black Friday, de R$ 597), garantia de 7 dias; comissão 45% (modal de afiliação). Recalculado: CPC de equilíbrio R$ 1,62 no base (conversão de equilíbrio ≈ 3%). Afiliação aguardando o aceite de termos pelo usuário.
+- Kit criativo + prompts + 2 SRTs em `criativos/guitarra-intensiva/`; revisão aprovada; revisor ganhou regra de "prazo curto" e o bloqueio de marca em Meta foi usado (`marca_permitida_em_meta`). 22 testes ok.
+- Proposta de teste de medição: R$ 250 em 5 dias, pausa com R$ 114 sem venda, encerra com R$ 217. Aguarda aprovação.
